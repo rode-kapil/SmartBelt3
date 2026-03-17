@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- MOBILE FIX -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Belt — Animal Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <div class="card">
+
+        <!-- HEADER -->
+        <div class="header">
+            <div class="logo">SB</div>
+            <div class="title">
+                <h2>Smart Belt</h2>
+                <p>Animal Monitoring — Cow</p>
+            </div>
+            <span class="status">Connected</span>
+        </div>
+
+        <!-- TEMPERATURE -->
+        <div class="info-box">
+            <div>
+                <h4>ANIMAL TEMPERATURE</h4>
+                <h1 id="temperature">-- °C</h1>
+                <p id="tempStatus">Measured from body sensor</p>
+            </div>
+            <div class="icon">🌡️</div>
+        </div>
+
+        <!-- LOCATION -->
+        <div class="info-box">
+            <div>
+                <h4>CURRENT COORDINATES</h4>
+                <h1 id="coordinates">0.0 , 0.0</h1>
+
+                <!-- MAP LINK -->
+                <a id="mapLink" href="#" target="_blank">Open in Google Maps</a>
+
+                <p>Latitude, Longitude (GPS)</p>
+            </div>
+            <div class="icon">📍</div>
+        </div>
+
+        <!-- GEOFENCE -->
+        <div class="info-box">
+            <div>
+                <h4>GEOFENCE STATUS</h4>
+                <h1 id="geofence">--</h1>
+                <p>YES = inside allowed area</p>
+            </div>
+            <div class="icon">🛡️</div>
+        </div>
+
+        <!-- FIRE -->
+        <div class="info-box">
+            <div>
+                <h4>FIRE ALERT</h4>
+                <h1 id="fire">--</h1>
+                <p id="fireStatus">Fire detection sensor near animal</p>
+            </div>
+            <div class="icon">🔥</div>
+        </div>
+
+        <!-- LAST UPDATED -->
+        <div class="last-updated">
+            Last Updated: <span id="lastUpdated">--</span>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <span>Device: ATmega328P • GSM/GPS</span>
+            <button onclick="fetchData()">Refresh</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

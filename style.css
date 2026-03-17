@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0b1a33, #050b18);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    padding: 10px;
+}
+
+/* RESPONSIVE CONTAINER */
+.app-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(180deg, #0e1f3d, #081427);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.logo {
+    background: #f6c453;
+    color: #000;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.title h2 {
+    font-size: 16px;
+}
+
+.title p {
+    font-size: 11px;
+    color: #9fb3c8;
+}
+
+.status {
+    margin-left: auto;
+    font-size: 11px;
+    color: #6ef3a5;
+}
+
+/* INFO BOX */
+.info-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.04);
+    padding: 12px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+}
+
+.info-box h4 {
+    font-size: 10px;
+    color: #9fb3c8;
+}
+
+.info-box h1 {
+    font-size: 18px;
+    margin: 4px 0;
+}
+
+.info-box p {
+    font-size: 10px;
+    color: #8fa3b8;
+}
+
+.icon {
+    font-size: 20px;
+}
+
+/* LAST UPDATED */
+.last-updated {
+    text-align: center;
+    font-size: 11px;
+    margin: 10px 0;
+    color: #9fb3c8;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.footer span {
+    font-size: 10px;
+    color: #9fb3c8;
+}
+
+.footer button {
+    background: #f6c453;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* ADD THIS AT END */
+
+#mapLink {
+    display: block;
+    margin: 4px 0;
+    font-size: 11px;
+    color: #6ef3a5;
+    text-decoration: none;
+}
+
+#mapLink:hover {
+    text-decoration: underline;
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 350px) {
+    .info-box h1 {
+        font-size: 16px;
+    }
+    .title h2 {
+        font-size: 14px;
+    }
+}
